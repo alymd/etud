@@ -1,0 +1,37 @@
+name: finance_etudiant
+description: Application de gestion financière pour étudiants
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Gestion d'état
+  provider: ^6.1.1
+
+  # Requêtes HTTP vers l'API Spring Boot
+  http: ^1.1.0
+
+  # Graphiques financiers
+  fl_chart: ^0.65.0
+
+  # Stockage local du token JWT
+  shared_preferences: ^2.2.2
+
+  # Icônes Material supplémentaires
+  cupertino_icons: ^1.0.2
+
+  # Formatage des dates
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
